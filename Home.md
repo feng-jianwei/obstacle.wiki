@@ -1,7 +1,5 @@
 <div align='center' ><font size='6'>计算机组成原理</font></div>
 
-[toc]
-
 # 概貌
 
 * 基本部件的结构与组织方式
